@@ -3,19 +3,19 @@ import { Header } from "./header";
 
 const services = [
   {
-    title: "Research",
+    title: "Technical Analysis",
     description:
-      "Structured market research, company study, and decision support for investors who want clarity before taking action.",
+      "Practical chart reading, price action, support and resistance, trends, and risk-reward planning.",
   },
   {
-    title: "Education",
+    title: "Fundamental Analysis",
     description:
-      "Practical learning experiences focused on market basics, risk awareness, portfolio thinking, and disciplined investing.",
+      "Simple study of businesses, sectors, financial information, market basics, and investment decision factors.",
   },
   {
-    title: "Investment",
+    title: "Market Psychology",
     description:
-      "Consultation-led guidance to help align market opportunities with goals, time horizon, and risk comfort.",
+      "Mentorship focused on discipline, emotional control, confidence, patience, and responsible decision-making.",
   },
 ];
 
@@ -52,66 +52,40 @@ const learningCards = [
 
 const trainingFramework = [
   {
-    level: "A. Primary Level — Stock Market & Financial Literacy",
-    summary: "Build a strong foundation before entering the market.",
+    level: "Technical Analysis",
+    summary: "Learn how to study price movement, market structure, charts, trends, support, resistance, and risk-reward planning.",
     topics: [
-      "Stock Market Fundamentals",
-      "Financial Literacy",
-      "Market Structure & Terminology",
-      "Understanding Stocks & Investments",
-      "Basics of Market Participation",
+      "Chart reading",
+      "Candlestick analysis",
+      "Support and resistance",
+      "Trend analysis",
+      "Risk-reward planning",
     ],
-    bestFor: "Complete Beginners",
+    bestFor: "Learners who want to analyze stocks with a practical, structured approach.",
   },
   {
-    level: "B. Secondary Level — Technical Analysis",
-    summary: "Learn to read the market with confidence.",
+    level: "Fundamental Analysis",
+    summary: "Understand how businesses, sectors, financial information, and market conditions can support informed decisions.",
     topics: [
-      "Technical Analysis Fundamentals",
-      "Candlestick Patterns",
-      "Price Action Analysis",
-      "Chart Reading",
-      "Technical Indicators",
-      "Trend Analysis",
+      "Company study",
+      "Financial literacy",
+      "Market fundamentals",
+      "Sector awareness",
+      "Investment decision basics",
     ],
-    bestFor:
-      "Learners who understand the basics and want to analyze the market effectively.",
+    bestFor: "Investors who want to understand value, quality, and long-term market opportunities.",
   },
   {
-    level: "C. Intermediate Level — Strategy & Risk Management",
-    summary: "Transform knowledge into a structured trading approach.",
+    level: "Market Psychology",
+    summary: "Build discipline, patience, emotional control, and confidence so decisions are not driven by fear or hype.",
     topics: [
-      "Risk Management",
-      "Trading Strategy Development",
-      "Backtesting",
-      "Forward Testing",
-      "Portfolio Management",
+      "Trading discipline",
+      "Emotional control",
+      "Decision-making process",
+      "Confidence building",
+      "Learning from real market examples",
     ],
-    bestFor: "Traders looking to build a systematic and disciplined trading process.",
-  },
-  {
-    level: "D. Graduate Level — Advanced Stock Analysis",
-    summary: "Develop a structured process for identifying opportunities.",
-    topics: [
-      "Stock Screening",
-      "Watchlist Creation",
-      "Trade Journaling",
-      "Post-Trade Analysis",
-      "Performance Evaluation",
-    ],
-    bestFor: "Traders seeking to improve consistency and decision-making.",
-  },
-  {
-    level: "E. Post Graduate Level — Trader Mindset & Discipline",
-    summary: "Master the psychology behind successful trading.",
-    topics: [
-      "Trading Psychology",
-      "Emotional Control",
-      "Decision Making",
-      "Discipline Building",
-      "Professional Trader Mindset",
-    ],
-    bestFor: "Traders focused on long-term growth and consistency.",
+    bestFor: "Beginners and intermediate learners who want a calmer, more responsible market mindset.",
   },
 ];
 
@@ -204,23 +178,23 @@ export default function Home() {
           <div>
             <p className="eyebrow">Research | Education | Investment</p>
             <h1>
-              Learn to read real market moves with strategy, risk, and discipline.
+              Learn how the stock market actually works and learn by implementing.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-[var(--muted)]">
-              Smart Growth Ventures helps learners understand price action,
-              buying zones, risk-reward planning, and disciplined exits through
-              practical stock market education and guided analysis.
+              From stock market basics to practical analysis, learn how the
+              market works through live training, real market examples, and
+              hands-on mentorship.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <a href="#contact" className="button-primary button-large">
                 Book a Consultation
               </a>
               <a href="#training" className="button-secondary button-large">
-                Explore Training/Courses
+                Explore Training & Courses
               </a>
             </div>
             <div className="mt-10 grid gap-3 sm:grid-cols-3">
-              {["Market Research", "Investor Education", "Strategy Consultation"].map(
+              {["Live Training", "Real Market Examples", "Hands-on Mentorship"].map(
                 (item) => (
                   <div key={item} className="mini-card">
                     {item}
@@ -273,7 +247,7 @@ export default function Home() {
       <section id="training" className="section">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <div className="learning-intro">
-            <p className="eyebrow">Training/Courses</p>
+            <p className="eyebrow">Training & Courses</p>
             <h2>Learn how the stock market actually works.</h2>
             <div className="learning-copy">
               <p>
@@ -424,19 +398,17 @@ export default function Home() {
       <section id="faq" className="section faq-section">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <div className="max-w-4xl">
-            <p className="eyebrow">FAQ</p>
+            <p className="eyebrow">What We Offer</p>
             <h2>What We Offer</h2>
-            <h3 className="mt-8">A Complete Roadmap from Beginner to Confident Trader</h3>
+            <h3 className="mt-8">Focused learning areas for practical stock market understanding.</h3>
             <p className="mt-4 text-lg leading-8 text-[var(--muted)]">
-              Whether you're taking your first step into the stock market or
-              looking to enhance your trading skills, our structured learning
-              pathway helps you progress systematically, from understanding the
-              fundamentals to developing professional-level analytical and
-              decision-making skills.
+              SMART helps beginners and intermediate learners build practical
+              understanding through three core learning areas: technical
+              analysis, fundamental analysis, and market psychology.
             </p>
           </div>
 
-          <div className="mt-12 grid gap-5">
+          <div className="mt-12 grid gap-5 lg:grid-cols-3">
             {trainingFramework.map((item) => (
               <article className="faq-card" key={item.level}>
                 <div>
@@ -457,11 +429,12 @@ export default function Home() {
           </div>
 
           <div className="faq-journey">
-            <h3>Your SMART Learning Journey</h3>
-            <p>Primary → Secondary → Intermediate → Graduate → Post Graduate</p>
+            <h3>Our Approach</h3>
+            <p>Learn -&gt; Practice -&gt; Ask -&gt; Improve</p>
             <p>
-              Learn the Basics → Analyze the Market → Build Strategies →
-              Evaluate Performance → Develop Discipline
+              The best way to learn the market is not just by watching lessons;
+              it is by understanding concepts and seeing how they apply in the
+              real world.
             </p>
           </div>
 
@@ -469,7 +442,7 @@ export default function Home() {
             <div>
               <p className="eyebrow">Call to Action</p>
               <h2>Start Your Stock Market Learning Journey</h2>
-              <p>Learn. Practice. Analyze. Improve.</p>
+              <p>Learn. Practice. Ask. Improve.</p>
             </div>
             <ul>
               <li>Start Learning Today</li>
@@ -479,12 +452,11 @@ export default function Home() {
           </div>
 
           <div className="faq-roadmap">
-            <h2>Don't Know Where to Start? We've Built the Roadmap for You.</h2>
+            <h2>Do not know where to start? We make stock market learning simple.</h2>
             <p>
-              From stock-market fundamentals to technical analysis, strategy,
-              risk management, performance evaluation, and trader mindset, follow
-              a structured path designed to help you become a more knowledgeable
-              and disciplined market participant.
+              From stock market basics to practical analysis, our training and
+              mentorship help you understand how the market works, analyze
+              information, and build your own decision-making process.
             </p>
           </div>
         </div>
@@ -495,50 +467,53 @@ export default function Home() {
           <div className="about-hero">
             <div>
               <p className="eyebrow">About SGV</p>
-              <h2>Empowering Nepalese investors through education, awareness, and skill development.</h2>
+              <h2>Making stock market learning simple, practical, and accessible.</h2>
             </div>
             <p>
-              Smart Growth Ventures exists to help learners become informed,
-              rational, and responsible market participants through practical
-              tools, structured education, community support, and proven market
-              techniques.
+              The stock market can feel complicated when you are trying to
+              figure everything out on your own. We are here to make it easier
+              to understand.
             </p>
           </div>
 
           <div className="about-grid">
             <article className="about-card">
-              <h3>Our Vision</h3>
+              <h3>Who We Are</h3>
               <p>
-                Our vision is to empower Nepalese investors and traders through
-                education, awareness, and skill development, helping individuals
-                achieve financial growth and independence.
+                We are a stock market training company focused on helping
+                beginners and intermediate learners build a strong understanding
+                of the market through structured education, practical examples,
+                and live mentorship.
               </p>
             </article>
             <article className="about-card">
-              <h3>Our Mission</h3>
+              <h3>What We Believe</h3>
               <p>
-                We aspire to reach and positively impact the millions of Nepalese
-                connected to the capital market by providing high-quality
-                education, practical tools, and proven market techniques.
+                Instead of overwhelming learners with complicated theories or
+                asking them to blindly follow stock tips, we focus on helping
+                them understand how the market works.
               </p>
             </article>
             <article className="about-card about-motto">
-              <h3>Motto</h3>
-              <p>"Learn, Earn & Grow Together"</p>
+              <h3>Our Goal</h3>
+              <p>Help learners analyze information and develop their own decision-making process.</p>
             </article>
           </div>
 
           <div className="about-detail-block">
             <div>
-              <p className="eyebrow">Our Core Values</p>
-              <h2>What guides the SGV learning community.</h2>
+              <p className="eyebrow">What We Do</p>
+              <h2>We turn stock market concepts into practical, easy-to-understand learning experiences.</h2>
             </div>
             <div className="about-list-grid">
               {[
-                ["Continuous Learning", "Continuous learning is the foundation of smarter decisions, financial success, and long-term growth."],
-                ["Continuous Positive Improvement", "Meaningful progress comes from continuously improving knowledge, skills, strategies, and actions."],
-                ["Growth", "Growth happens when individuals and communities learn, contribute, and grow together."],
-                ["WIN-WIN-WIN", "Sustainable success is created when students, partners, and the company all benefit and grow together."],
+                ["Understand Stock Market Fundamentals", "Build a clear foundation before making market decisions."],
+                ["Learn How to Analyze Stocks", "Study charts, companies, market behavior, and important decision points."],
+                ["Understand Fundamental and Technical Analysis", "Connect both sides of analysis so learning becomes practical."],
+                ["Learn Through Real Market Examples", "Use live examples to see how concepts apply in actual market conditions."],
+                ["Ask Questions Through Live Mentorship", "Clarify doubts directly so confusion does not slow your learning."],
+                ["Research the Market with Structure", "Develop a practical process for studying opportunities and risks."],
+                ["Build Knowledge and Confidence", "Make more informed decisions with stronger understanding and discipline."],
               ].map(([title, text]) => (
                 <article className="about-mini" key={title}>
                   <h3>{title}</h3>
@@ -550,15 +525,15 @@ export default function Home() {
 
           <div className="about-detail-block">
             <div>
-              <p className="eyebrow">Our Objectives</p>
-              <h2>Building awareness, skills, community, and outreach.</h2>
+              <p className="eyebrow">Our Approach</p>
+              <h2>Learn -&gt; Practice -&gt; Ask -&gt; Improve</h2>
             </div>
             <div className="about-list-grid">
               {[
-                ["Investor Awareness", "Promote financial literacy and market awareness through educational programs, events, and campaigns."],
-                ["Skill Development", "Provide members with practical tools, strategies, and frameworks to analyze markets effectively."],
-                ["Community Building", "Create a collaborative environment where investors and traders can learn, share experiences, and grow together."],
-                ["Market Outreach", "Support NEPSE participants with the knowledge needed to make informed investment decisions."],
+                ["Learn", "Understand the concept in simple language before applying it."],
+                ["Practice", "Use real market examples and guided exercises to build practical skill."],
+                ["Ask", "Clarify doubts through mentorship and active discussion."],
+                ["Improve", "Review decisions, strengthen discipline, and keep improving your process."],
               ].map(([title, text]) => (
                 <article className="about-mini" key={title}>
                   <h3>{title}</h3>
@@ -570,15 +545,14 @@ export default function Home() {
 
           <div className="about-detail-block">
             <div>
-              <p className="eyebrow">Activities & Initiatives</p>
-              <h2>Practical programs for real market learning.</h2>
+              <p className="eyebrow">Video Tutorials</p>
+              <h2>Learning support through practical video lessons.</h2>
             </div>
             <div className="about-list-grid">
               {[
-                ["Workshops & Seminars", "Interactive learning sessions focused on technical analysis, investment strategies, and trading psychology."],
-                ["Webinars & Online Events", "Educational discussions covering IPOs, market trends, and practical trading techniques."],
-                ["SMART 21-Day Challenge", "A structured learning experience designed to strengthen trading knowledge and market discipline."],
-                ["Research & Market Analysis", "Regular market observations and educational guidance to help investors improve decision-making."],
+                ["Concept Lessons", "Simple videos that explain stock market ideas in a beginner-friendly way."],
+                ["Practical Analysis", "Video examples that show how market concepts appear on real charts."],
+                ["Mentorship Support", "Tutorials and guidance designed to help learners keep practicing after class."],
               ].map(([title, text]) => (
                 <article className="about-mini" key={title}>
                   <h3>{title}</h3>
@@ -590,29 +564,26 @@ export default function Home() {
 
           <div className="about-split">
             <article>
-              <h3>Our Achievements</h3>
+              <h3>Why SMART Exists</h3>
               <ul>
-                <li>Built a committed team of professionals, contributors, and volunteers united by a shared vision.</li>
-                <li>Established vibrant learning communities across WhatsApp, Telegram, YouTube, and social media platforms.</li>
-                <li>Delivered impactful educational programs, webinars, workshops, challenges, and market-focused initiatives.</li>
-                <li>Built strategic collaborations with leading market-related organizations and platforms.</li>
-                <li>Developed a growing nationwide network of traders, investors, and financial learners.</li>
+                <li>To make stock market learning less confusing for new learners.</li>
+                <li>To replace blind tips with practical understanding.</li>
+                <li>To help learners build confidence through practice and mentorship.</li>
               </ul>
             </article>
             <article>
-              <h3>Our Future Goals</h3>
+              <h3>Who We Help</h3>
               <ul>
-                <li>Reach, aware, and educate millions of Nepalese stock market participants.</li>
-                <li>Develop a comprehensive ecosystem of financial education resources and learning tools.</li>
-                <li>Establish SMART as Nepal's trusted platform for investor education and community development.</li>
-                <li>Expand access to practical and affordable market education nationwide.</li>
+                <li>Beginners taking their first step into the stock market.</li>
+                <li>Intermediate learners who want more structure and clarity.</li>
+                <li>Investors and traders who want to make informed decisions.</li>
               </ul>
             </article>
           </div>
 
           <div className="about-footer-note">
-            <strong>Team Members</strong>
-            <span>Video Tutorials (YouTube Link)</span>
+            <strong>Learn by implementing</strong>
+            <span>Video tutorials and mentorship support</span>
           </div>
         </div>
       </section>
@@ -620,11 +591,12 @@ export default function Home() {
       <section id="services" className="section bg-[var(--soft)]">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <div className="max-w-3xl">
-            <p className="eyebrow">Services</p>
-            <h2>Built for investors, learners, and market professionals.</h2>
+            <p className="eyebrow">Learning Focus</p>
+            <h2>Simple, practical training for real market understanding.</h2>
             <p className="mt-5 text-lg leading-8 text-[var(--muted)]">
-              The service structure follows SGV's core brand promise while
-              avoiding unrealistic return claims or trading hype.
+              Our training focuses on clear concepts, practical examples, and
+              live mentorship so learners can build their own decision-making
+              process.
             </p>
           </div>
           <div className="mt-12 grid gap-5 md:grid-cols-3">
@@ -633,7 +605,7 @@ export default function Home() {
                 <div className="service-index">0{index + 1}</div>
                 <h3>{service.title}</h3>
                 <p>{service.description}</p>
-                <a href="#contact">Discuss this service</a>
+                <a href="#contact">Ask about this topic</a>
               </article>
             ))}
           </div>

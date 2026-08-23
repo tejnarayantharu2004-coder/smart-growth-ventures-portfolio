@@ -121,6 +121,19 @@ a {
   background: rgba(201, 151, 53, 0.08);
 }
 
+.nav-link-dropdown {
+  gap: 0.45rem;
+}
+
+.dropdown-chevron {
+  display: inline-block;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-0.12rem) rotate(45deg);
+}
+
 .service-menu {
   position: absolute;
   left: 0;

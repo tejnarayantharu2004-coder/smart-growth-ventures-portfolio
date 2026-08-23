@@ -6,14 +6,14 @@ import { useState } from "react";
 const navItems = [
   { label: "Home", href: "/" },
   { label: "About", href: "#about" },
-  { label: "Training/Courses", href: "#training" },
+  { label: "Training & Courses", href: "#training" },
   { label: "Blog", href: "#insights" },
   { label: "Free Resource Library", href: "#resources" },
-  { label: "FAQ", href: "#faq" },
+  { label: "What We Offer", href: "#faq" },
   { label: "Contact Us", href: "#contact" },
 ];
 
-const courseItems = ["Stock Market Fundamentals", "Technical Analysis", "Risk Management"];
+const courseItems = ["Technical Analysis", "Fundamental Analysis", "Market Psychology"];
 
 export function Header() {
   const [open, setOpen] = useState(false);
@@ -34,16 +34,16 @@ export function Header() {
 
         <nav className="header-nav" aria-label="Primary navigation">
           {navItems.map((item) =>
-            item.label === "Training/Courses" ? (
+            item.label === "Training & Courses" ? (
               <div className="group relative" key={item.href}>
-                <a className="nav-link flex items-center gap-1" href={item.href}>
-                  Training/Courses <span className="text-xs">v</span>
+                <a className="nav-link nav-link-dropdown" href={item.href}>
+                  Training & Courses <span className="dropdown-chevron" aria-hidden="true" />
                 </a>
                 <div className="service-menu">
                   {courseItems.map((service) => (
                     <a
                       className="focus-ring block rounded-md px-4 py-3 text-sm text-white/68 hover:bg-white/[0.05] hover:text-white"
-                      href="#services"
+                      href="#faq"
                       key={service}
                     >
                       {service}
@@ -112,7 +112,7 @@ export function Header() {
               {courseItems.map((service) => (
                 <a
                   className="focus-ring rounded-md px-4 py-3 text-[var(--muted)]"
-                  href="#services"
+                  href="#faq"
                   key={service}
                   onClick={() => setOpen(false)}
                 >
