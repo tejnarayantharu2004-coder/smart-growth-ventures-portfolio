@@ -176,7 +176,6 @@ export default function Home() {
         <div className="hero-bg absolute inset-0 -z-10" />
         <div className="mx-auto grid min-h-[calc(100vh-97px)] max-w-7xl items-center gap-12 px-5 py-20 lg:grid-cols-[1.02fr_0.98fr] lg:px-8">
           <div>
-            <p className="eyebrow">Research | Education | Investment</p>
             <h1>
               Learn how the stock market actually works and learn by implementing.
             </h1>
@@ -185,23 +184,6 @@ export default function Home() {
               market works through live training, real market examples, and
               hands-on mentorship.
             </p>
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <a href="#contact" className="button-primary button-large">
-                Book a Consultation
-              </a>
-              <a href="#training" className="button-secondary button-large">
-                Explore Training & Courses
-              </a>
-            </div>
-            <div className="mt-10 grid gap-3 sm:grid-cols-3">
-              {["Live Training", "Real Market Examples", "Hands-on Mentorship"].map(
-                (item) => (
-                  <div key={item} className="mini-card">
-                    {item}
-                  </div>
-                ),
-              )}
-            </div>
           </div>
 
           <div className="hero-panel" aria-label="Stock market technical analysis visual">
